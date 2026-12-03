@@ -1,0 +1,14 @@
+{
+  "name": "kaveh-ahangar-leaderboard",
+  "version": "1.0.0",
+  "description": "Leaderboard server for the Kaveh Ahangar game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
